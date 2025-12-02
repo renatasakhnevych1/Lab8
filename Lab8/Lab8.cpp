@@ -1,5 +1,29 @@
 ﻿#include <iostream>
+#include <time.h>
+#include <cstdlib>
 using namespace std;
+
+//Zad2.3
+//void zamiana(int* a, int* b) {
+//	int tmp = *a;
+//	*a = *b;
+//	*b = tmp;
+//}
+
+//Zad4
+//float sredniaArytmetyczna(int *tab, int size) {
+//	srand(time(NULL));
+//	for (int i = 0; i < size; i++) {
+//		tab[i] = (rand() % 100) + 1;
+//		cout << tab[i] << ", ";
+//	}
+//	float suma = 0.0;
+//	for (int i = 0; i < size; i++) {
+//		suma += tab[i];
+//	}
+//	suma /= size;
+//	return suma;
+//}
 
 
 int main()
@@ -29,17 +53,64 @@ int main()
 	for (int i = 0; i < 10; i++) {
 		cout << jakas_tablica[i] << ", ";
 	}*/
-	const int size = 3;
-	int tab[size] = { 56,3,98 };
+	//Zad 2.1
+	/*const int size = 3;
+	int tab[size] = { 56, 3, 98 };
+	int tab2[size];
 	int* ptr;
+
 	for (int i = 0; i < size; i++) {
 		ptr = &tab[i];
-		cout <<i<<": " << tab[i] << ", ";
-	}
-	
-	int tab2[size];
-	for (int i = 0; i < size; i++) {
-		*ptr = tab2[i];
+		tab2[i] = *ptr;
 		cout << i << ": " << tab2[i] << ", ";
+	}*/
+	//Zad 2.2
+	/*const int size = 3;
+	int tab[size] = { 56, 3, 98 };
+
+	int* p = tab; 
+
+	for (int i = 0; i < size; i++) {
+		cout << "Adres: " << p << ", ";
+		cout << "Wartosc: " << *p << endl;
+		p++;  
+	}*/
+	//Zad 2.3
+	/*int a = 10, b = 20;
+	zamiana(&a, &b);
+	cout << a << ", " << b;*/
+
+	//Zad2.1
+	/*int tab[10] = { 0,0,0,0,0,0,0,0,0,0 };
+	int* wskaznik;
+	wskaznik = &tab[0];
+	for (int i = 0; i < 10; i++) {
+		wskaznik++;
+		*wskaznik = 9;
+	}*/
+	//Zad3
+	/*int size;
+	cout << "Podaj rozmiar tablicy: " << endl;
+	cin >> size;
+	float* tab = new float[size];
+	for (int i = 0; i < size; i++) {
+		tab[i] = i;
 	}
+	float* wsk;
+	wsk = &tab[size - 1];
+	while (1) {
+		wsk--;
+		*wsk = 0;
+		break;
+	}*/
+	//Zad4
+	/*int size;
+	cout << "Podaj rozmiar tablicy: " << endl;
+	cin >> size;
+	int* tab = new int[size];
+	cout<<"\nŚrednia arytmetyczna wynosi:"<<sredniaArytmetyczna(tab, size);*/
+	//Zad5
+
+
+
 }
